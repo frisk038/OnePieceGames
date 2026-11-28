@@ -44,6 +44,15 @@ const GAMES = [
     color: "#6a0dad",
     tag: "Devinette",
   },
+  {
+    id: "onepiecehair",
+    title: "One Piece Hair",
+    emoji: "💇",
+    description: "Remplis la grille des couleurs de cheveux — hommes, femmes, utilisateurs de Fruits du Démon. Connais-tu chaque chevelure ?",
+    url: "https://frisk038.github.io/onepiecehair/",
+    color: "#c084fc",
+    tag: "Couleurs",
+  },
 ];
 
 function buildCard(game) {
