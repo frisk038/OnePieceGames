@@ -53,6 +53,24 @@ const GAMES = [
     color: "#c084fc",
     tag: "Couleurs",
   },
+  {
+    id: "onepieceposes",
+    title: "One Piece Poses",
+    emoji: "🕺",
+    description: "Sans vous concerter, imitez la pose la plus iconique du personnage tiré au sort. Qui sera le plus en phase avec son nakama ?",
+    url: "https://frisk038.github.io/onepieceposes/",
+    color: "#f4a261",
+    tag: "Party Game",
+  },
+  {
+    id: "onepieceepiteth",
+    title: "One Piece Épithète",
+    emoji: "📜",
+    description: "\"Le Roux\", \"L'Œil de Faucon\", \"La Jambe Noire\"... Retrouve le personnage derrière son épithète. 3 niveaux de difficulté !",
+    url: "https://frisk038.github.io/onepieceepiteth/",
+    color: "#f5c842",
+    tag: "Devinette",
+  },
 ];
 
 function buildCard(game) {
